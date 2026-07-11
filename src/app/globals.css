@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --rosa-claro: #f2d0d7;
+  --rosa-fuerte: #f26b9c;
+  --rosa-medio: #f291b5;
+  --rosa-suave: #f2bbcf;
+  --azul-oscuro: #be326c;
+}
+
+@theme {
+  --color-rosaclaro: #f2d0d7;
+  --color-rosafuerte: #f26b9c;
+  --color-rosamedio: #f291b5;
+  --color-rosasuave: #f2bbcf;
+  --color-azuloscuro: #be326c;
+  --font-script: "Pacifico", cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(180deg, #fff5f8 0%, #fdeaf1 100%);
+  color: var(--azul-oscuro);
+}
+
+/* Ocultar scrollbar del carrusel de miniaturas */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(1.03);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.animate-fade {
+  animation: fadeIn 0.7s ease;
+}
+
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+.animate-floaty {
+  animation: floaty 3s ease-in-out infinite;
+}
+
+
